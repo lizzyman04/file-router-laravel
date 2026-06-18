@@ -1,0 +1,59 @@
+{
+    "name": "lizzyman04/file-router-laravel",
+    "description": "Laravel adapter for lizzyman04/file-router — Next.js-style file-based routing inside Laravel.",
+    "type": "library",
+    "keywords": ["laravel", "router", "file-based-routing", "nextjs", "routing"],
+    "homepage": "https://github.com/lizzyman04/file-router-laravel",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Arlindo",
+            "email": "admin@tudocomlizzyman.com",
+            "homepage": "https://lizzyman04.omeu.space",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "lizzyman04/file-router": "dev-main",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../file-router",
+            "options": { "symlink": true }
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/lizzyman04/file-router"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "FileRouter\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FileRouter\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "FileRouter\\Laravel\\FileRouterServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
