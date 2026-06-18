@@ -25,11 +25,6 @@
     },
     "repositories": [
         {
-            "type": "path",
-            "url": "../file-router",
-            "options": { "symlink": true }
-        },
-        {
             "type": "vcs",
             "url": "https://github.com/lizzyman04/file-router"
         }
