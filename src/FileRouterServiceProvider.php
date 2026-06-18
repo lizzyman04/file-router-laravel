@@ -3,7 +3,7 @@
 namespace FileRouter\Laravel;
 
 use FileRouter\FileRouter;
-use FileRouter\Laravel\Extractor\CommentMethodExtractor;
+use FileRouter\Extractor\CommentMethodExtractor;
 use Illuminate\Support\ServiceProvider;
 
 /**
